@@ -5,8 +5,16 @@ dossierJoueur=$1
 for Ligne in $dossierJoueur/*
 do
     for Colonne in $Ligne/*
-        cat $Colonne | tr '\n' ' '
+    do
+        contenu=$(cat $Colonne)
+        if [ $contenu -eq 1 ] || [ $contenu -eq 2 ]
+            echo -n 'X' 
+        elif [ $contenu -eq 3]
+            echo -n ' ' 
+        elif [ $contenu -eq 4]
+            echo -n 'B' 
+        fi  
     done
-    echo '\n' #end of each line
+    echo #end of each line
 done
 }
