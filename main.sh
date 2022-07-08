@@ -30,11 +30,4 @@ playPlayer2(){
 
 }
 
-isDone() 
-boat1 = 'boat1.txt'
-boat2 = 'boat2.txt'
-if [ boat1 || boat2 ]
-    return 1
-else 
-    return 0
-fi 
+
