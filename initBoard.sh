@@ -14,11 +14,11 @@ do
 	mkdir $dossier/j$numeroJoueur
 	for i in $(seq 0 $1)	#$1 à prendre en pipe de la fonction askSize / création des dossiers lignes
 	do
-		mkdir $dossier/j$numeroJoueur/l$i
+		mkdir $dossier/j$numeroJoueur/$i #ligne
 		for j in $(seq 0 $1)
 		do
-			touch $dossier/j$numeroJoueur/l$i/c$j
-			echo "X" >  $dossier/j$numeroJoueur/l$i/c$j  
+			touch $dossier/j$numeroJoueur/$i/$j #colonne
+			echo "X" >  $dossier/j$numeroJoueur/$i/$j  
 		done
 	done
 done
