@@ -1,4 +1,6 @@
 #!/bin/bash
+source get.sh
+
 
 askPlayerBoat(){
   player=$1
@@ -14,4 +16,4 @@ askPlayerBoat(){
     done
 }
 
-askPlayerBoat
+askPlayerBoat $1 $2
