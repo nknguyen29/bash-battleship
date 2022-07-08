@@ -4,11 +4,11 @@
 
 getx(){
 
-    read -p " Entrer le numéro de la ligne: " a  
-    while [ $a -lt 0 ] || [ $a -gt 10 ] || [ $a -eq " "]
+    read -p " Entrer le numéro de la ligne: " a
+    while [ $a -lt 0 ] || [ $a -gt 10 ] || [ $a = " " ]
          do
             echo " Taille de la board non respectée "
-            read -p " Entrer le numéro de la ligne: " a 
+            read -p " Entrer le numéro de la ligne: " a
         done
 
     echo $a
@@ -18,14 +18,13 @@ getx(){
 
 gety(){
 
-    read -p " Entrer le numéro de la colonne: " a  
-    while [ $a -lt 0 ] || [ $a -gt 10 ] || [ $a -eq " "]
+    read -p " Entrer le numéro de la colonne: " a
+    while [ $a -lt 0 ] || [ $a -gt 10 ] || [ $a = " " ]
          do
             echo " Taille de la board non respectée "
-            read -p " Entrer le numéro de la colonne: " a 
+            read -p " Entrer le numéro de la colonne: " a
         done
 
     echo $a
 
 }
-
