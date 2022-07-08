@@ -1,9 +1,10 @@
 #!/bin/bash
 
 
-getx (){
 
-    read -p " Entrer le numéro de la ligne: " a  #  Ligne :  / dossier
+getx(){
+
+    read -p " Entrer le numéro de la ligne: " a  
     while [ $a -lt 0 ] || [ $a -gt $size ]
          do
             echo " Taille de la board non respectée "
@@ -15,9 +16,9 @@ getx (){
 }
 
 
-gety (){
+gety(){
 
-    read -p " Entrer le numéro de la colonne: " a  #  Ligne :  / dossier
+    read -p " Entrer le numéro de la colonne: " a  
     while [ $a -lt 0 ] || [ $a -gt $size ]
          do
             echo " Taille de la board non respectée "
