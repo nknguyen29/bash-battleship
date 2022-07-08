@@ -11,14 +11,22 @@ askPlayerBoat(){
   else
     echo "Player 2"
   fi
-  echo "Ou voulez vous placer vos bateaux"
-  echo "Vous avez 6 coordonne à placer"
+  echo "Où voulez vous placer vos bateaux"
+  echo "Vous avez 6 coordonnées à placer"
+clear 
   for i in $(seq 1 6)
     do
-      echo "Vous placez votre $i points"
+       echo "Placez le point n°$i"
       x=$(getx)
       y=$(gety)
+	while [ $(cat $path/j$player/$x/$y) -eq 1 ]
+	do
+		echo "L'emplacement choisi a déjà un bateau, veuillez indiquer d'autres coordonnées"
+		x=$(getx)
+		y=$(gety)
+ 	done
       echo 1 > $path/j$player/$x/$y
+	clear
     done
 }
 
