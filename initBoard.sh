@@ -18,12 +18,10 @@ do
 		for j in $(seq 0 $1)
 		do
 			touch $dossier/j$numeroJoueur/$i/$j #colonne
-			echo "2" >  $dossier/j$numeroJoueur/$i/$j  
+			echo "2" >  $dossier/j$numeroJoueur/$i/$j
 		done
 	done
 done
 echo $dossier
 
 }
-
-initBoard 10

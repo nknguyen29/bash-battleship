@@ -7,9 +7,9 @@ askPlayerBoat(){
   path=$2
   if [ $player -eq 1 ]
   then
-    echo " Player 1"
+    echo "--------------------------------------------Player 1 --------------------------------------------"
   else
-    echo "Player 2"
+    echo "--------------------------------------------Player 2--------------------------------------------"
   fi
   echo "Ou voulez vous placer vos bateaux"
   echo "Vous avez 6 coordonne à placer"
