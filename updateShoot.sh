@@ -7,11 +7,11 @@ x=$2
 y=$3
 dossier=$4
 
-if [ $(cat $dossier/j$numJoueur/$x/$y) -eq 1 ]
-then 
-	4 > $dossier/j$numJoueur/$x/$y
+if [ $(cat $dossier/$numJoueur/$x/$y) -eq 1 ]
+then
+	echo 4 > $dossier/$numJoueur/$x/$y
 else
-	3 > $dossier/j$numJoueur/$x/$y
+	echo 3 > $dossier/$numJoueur/$x/$y
 fi
 
 }

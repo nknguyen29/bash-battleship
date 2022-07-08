@@ -4,6 +4,8 @@ source get.sh
 source isTouch.sh
 source isDone.sh
 source displaywinner.sh
+source updateShoot.sh
+source displayBoard.sh
 
 shoot(){
   echo "-------------------------------------------- Player $1 --------------------------------------------"
@@ -13,15 +15,21 @@ shoot(){
   if [ $player = "j1" ]
   then
     opponent="j2"
+  else
+    opponent="j1"
   fi
+  displayBoard $path/$opponent
   x=$(getx)
   y=$(gety)
   check=$(cat $path/$opponent/$x/$y)
+  updateShoot $opponent $x $y $path
   if [ $check = "1" ]
   then
     echo "Vous avez touché un bateau de votre adversaire ! rejouez"
+
     if [ $(isDone $path/$opponent) -ne 0 ]
     then
+
       shoot $player $path
     else
       displayWinner j1 J2

@@ -13,7 +13,6 @@ askPlayerBoat(){
   fi
   echo "Où voulez vous placer vos bateaux"
   echo "Vous avez 6 coordonnées à placer"
-clear 
   for i in $(seq 1 6)
     do
        echo "Placez le point n°$i"
@@ -26,7 +25,6 @@ clear
 		y=$(gety)
  	done
       echo 1 > $path/j$player/$x/$y
-	clear
     done
 }
 

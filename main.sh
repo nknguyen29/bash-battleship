@@ -28,9 +28,11 @@ while [ $done1 -ne 0 ] || [ $done2 -ne 0]
 do
   done1=$(isDone $path/j1)
   done2=$(isDone $path/j2)
+  displayBoard $path/j2
   shoot j1 $path
   if [ $(isDone $path/j2) -ne 0 ]
   then
+    displayBoard $path/j1
     shoot j2 $path
   fi
 done
