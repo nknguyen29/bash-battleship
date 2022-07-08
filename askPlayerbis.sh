@@ -55,7 +55,8 @@ askPlayerBoat(){
                     break
                 else 
                 echo 1 > $path/j$player/$x/$y
-                $y=$($y+1)
+                y=$($y+1)
+                fi
             done
 
         elif [ $direction == "verti" ]
@@ -68,7 +69,8 @@ askPlayerBoat(){
                     break
                 else 
                 echo 1 > $path/j$player/$x/$y
-                $x=$($x+1)
+                x=$($x+1)
+                fi
             done
         fi
     done
